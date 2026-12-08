@@ -2,6 +2,8 @@
 
 프리미어 프로 패널과 보조앱을 한 번에 까는 설치 파일이에요.
 
+- **CamPair 0.83.0** — [설치 파일 받기](https://github.com/FriedGrapes/editmate-campair-win/releases/download/campair-v0.83.0/CamPair_Windows_Setup_v0.83.0.exe)
+- **EditMate 3.4.5** — [설치 파일 받기](https://github.com/FriedGrapes/editmate-campair-win/releases/download/editmate-v3.4.5/EditMate_Windows_Setup_v3.4.5.exe)
 
 ## 까는 법
 1. 위에서 설치 파일을 받아 더블클릭 → [확인]
