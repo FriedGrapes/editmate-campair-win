@@ -1,3 +1,20 @@
 {
-  "apps": {}
+  "apps": {
+    "CamPair": {
+      "version": "0.83.0",
+      "url": "https://github.com/FriedGrapes/editmate-campair-win/releases/download/campair-v0.83.0/CamPair_Windows_Setup_v0.83.0.exe",
+      "sha256": "a523b64db1f7c7bef9b2d495535ea899465f8c8cc9631a3dfa96806a1cee5f57",
+      "size": 87135744,
+      "notes": "첫 동료판",
+      "at": "2026-12-08T14:42:44+0900"
+    },
+    "EditMate": {
+      "version": "3.4.5",
+      "url": "https://github.com/FriedGrapes/editmate-campair-win/releases/download/editmate-v3.4.5/EditMate_Windows_Setup_v3.4.5.exe",
+      "sha256": "b0859001a9fe8fd513a681b6dff2c6b82bfc0009449b22259136e77ada8e4129",
+      "size": 218995200,
+      "notes": "첫 동료판",
+      "at": "2026-12-08T14:43:34+0900"
+    }
+  }
 }
