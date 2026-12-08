@@ -1,20 +1,20 @@
 {
   "apps": {
     "CamPair": {
-      "version": "0.83.0",
-      "url": "https://github.com/FriedGrapes/editmate-campair-win/releases/download/campair-v0.83.0/CamPair_Windows_Setup_v0.83.0.exe",
-      "sha256": "a523b64db1f7c7bef9b2d495535ea899465f8c8cc9631a3dfa96806a1cee5f57",
-      "size": 87135744,
-      "notes": "첫 동료판",
-      "at": "2026-12-08T14:42:44+0900"
+      "version": "0.84.0",
+      "url": "https://github.com/FriedGrapes/editmate-campair-win/releases/download/campair-v0.84.0/CamPair_Windows_Setup_v0.84.0.exe",
+      "sha256": "47cf9fa43566bdae4e00257dcc026d08ffb69ad2eb8034b5afe9ecdc3ae1ac80",
+      "size": 90380800,
+      "notes": "백신 오탐 줄이기(설치 파일·보조앱에 판 정보·아이콘) · CamPair 0.84: 구도를 아래에 띄움·따라가는 중 표시",
+      "at": "2026-12-08T15:31:29+0900"
     },
     "EditMate": {
       "version": "3.4.5",
       "url": "https://github.com/FriedGrapes/editmate-campair-win/releases/download/editmate-v3.4.5/EditMate_Windows_Setup_v3.4.5.exe",
-      "sha256": "b0859001a9fe8fd513a681b6dff2c6b82bfc0009449b22259136e77ada8e4129",
-      "size": 218995200,
-      "notes": "첫 동료판",
-      "at": "2026-12-08T14:43:34+0900"
+      "sha256": "1ef1f199c935a99c9fbc974399f84d363a804a82cab046609189f8c80a97e4e7",
+      "size": 222248960,
+      "notes": "백신 오탐 줄이기(설치 파일·보조앱에 판 정보·아이콘) · CamPair 0.84: 구도를 아래에 띄움·따라가는 중 표시",
+      "at": "2026-12-08T15:32:25+0900"
     }
   }
 }
