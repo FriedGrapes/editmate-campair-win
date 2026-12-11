@@ -1,12 +1,12 @@
 {
   "apps": {
     "CamPair": {
-      "version": "0.84.0",
-      "url": "https://github.com/FriedGrapes/editmate-campair-win/releases/download/campair-v0.84.0/CamPair_Windows_Setup_v0.84.0.exe",
-      "sha256": "47cf9fa43566bdae4e00257dcc026d08ffb69ad2eb8034b5afe9ecdc3ae1ac80",
-      "size": 90380800,
-      "notes": "백신 오탐 줄이기(설치 파일·보조앱에 판 정보·아이콘) · CamPair 0.84: 구도를 아래에 띄움·따라가는 중 표시",
-      "at": "2026-12-08T15:31:29+0900"
+      "version": "0.89.0",
+      "url": "https://github.com/FriedGrapes/editmate-campair-win/releases/download/campair-v0.89.0/CamPair_Windows_Setup_v0.89.0.exe",
+      "sha256": "6a6ea35f41c0c0dce963e14087805cc365236ecb15b11df2f0c01e5191b37429",
+      "size": 91003904,
+      "notes": "CamPair 0.89: 캠이 많은 큰 시퀀스에서 패널이 프리미어를 오래 붙잡던 멈춤을 줄였어요 · 오류가 나면 자동으로 보고돼요(처음 한 번 허락) · 다음 업데이트부터는 대부분 프리미어를 껐다 켤 필요가 없어요(이번 한 번만 껐다 켜 주세요) · 캠 트랙을 더 잘 알아보고 ⚙ 목록에서 한 번에 켤 수 있어요",
+      "at": "2026-12-11T15:59:39+0900"
     },
     "EditMate": {
       "version": "3.4.5",
