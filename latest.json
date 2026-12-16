@@ -1,12 +1,12 @@
 {
   "apps": {
     "CamPair": {
-      "version": "0.89.0",
-      "url": "https://github.com/FriedGrapes/editmate-campair-win/releases/download/campair-v0.89.0/CamPair_Windows_Setup_v0.89.0.exe",
-      "sha256": "6a6ea35f41c0c0dce963e14087805cc365236ecb15b11df2f0c01e5191b37429",
-      "size": 91003904,
-      "notes": "CamPair 0.89: 캠이 많은 큰 시퀀스에서 패널이 프리미어를 오래 붙잡던 멈춤을 줄였어요 · 오류가 나면 자동으로 보고돼요(처음 한 번 허락) · 다음 업데이트부터는 대부분 프리미어를 껐다 켤 필요가 없어요(이번 한 번만 껐다 켜 주세요) · 캠 트랙을 더 잘 알아보고 ⚙ 목록에서 한 번에 켤 수 있어요",
-      "at": "2026-12-11T15:59:39+0900"
+      "version": "0.90.1",
+      "url": "https://github.com/FriedGrapes/editmate-campair-win/releases/download/campair-v0.90.1/CamPair_Windows_Setup_v0.90.1.exe",
+      "sha256": "c2cfe74f56279f66fa5cd939c096077c05bf56cd211060529c2e15c831af7da0",
+      "size": 91016192,
+      "notes": "탭 전환이 거의 바로 반응해요 — 헤드를 옮기면 캠 칸이 바로 바뀌고, 칸을 누르면 바로 켜짐 표시. 헤드를 끄는 동안 PC 부담도 줄었어요.",
+      "at": "2026-12-16T14:06:50+0900"
     },
     "EditMate": {
       "version": "3.4.5",
